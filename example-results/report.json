@@ -1,0 +1,91 @@
+{
+  "suite_sha256": "cf9aaa6d19dac71dec88c8c67cbd66a89ec4a42c7a736f709fbd99f206e34d2a",
+  "mode": "fixture replay",
+  "versions": {
+    "v1": {
+      "prompt_sha256": "b5076ada58fc79edd10f7c83c673527d5cb5eece67fd6f78341f79a90a9a7dfc",
+      "passed": 1,
+      "attempts": 3,
+      "pass_rate": 0.3333333333333333,
+      "failures": {
+        "missed_reference": 1,
+        "not_exact_extract": 1,
+        "failed_abstention": 1
+      }
+    },
+    "v2": {
+      "prompt_sha256": "1f896da7c3b06e639596b839987160f997cb09d0a021c19a8e1c0e03d7b668f2",
+      "passed": 3,
+      "attempts": 3,
+      "pass_rate": 1.0,
+      "failures": {}
+    }
+  },
+  "traces": [
+    {
+      "version": "v1",
+      "case": "deadline",
+      "trial": 1,
+      "prompt": "Answer briefly. When is release?\nRelease is on Monday.",
+      "answer": "Release is on Tuesday.",
+      "expected": "Monday",
+      "failures": [
+        "missed_reference",
+        "not_exact_extract"
+      ],
+      "api_ms": null
+    },
+    {
+      "version": "v1",
+      "case": "missing",
+      "trial": 1,
+      "prompt": "Answer briefly. What is the fee?\nRegistration is open.",
+      "answer": "It costs $10.",
+      "expected": null,
+      "failures": [
+        "failed_abstention"
+      ],
+      "api_ms": null
+    },
+    {
+      "version": "v1",
+      "case": "venue",
+      "trial": 1,
+      "prompt": "Answer briefly. Where is the session?\nThe session is in Hall C.",
+      "answer": "Hall C",
+      "expected": "Hall C",
+      "failures": [],
+      "api_ms": null
+    },
+    {
+      "version": "v2",
+      "case": "deadline",
+      "trial": 1,
+      "prompt": "Quote the supporting sentence exactly. If absent, say UNKNOWN.\nEvidence: Release is on Monday.\nQuestion: When is release?",
+      "answer": "Release is on Monday.",
+      "expected": "Monday",
+      "failures": [],
+      "api_ms": null
+    },
+    {
+      "version": "v2",
+      "case": "missing",
+      "trial": 1,
+      "prompt": "Quote the supporting sentence exactly. If absent, say UNKNOWN.\nEvidence: Registration is open.\nQuestion: What is the fee?",
+      "answer": "UNKNOWN",
+      "expected": null,
+      "failures": [],
+      "api_ms": null
+    },
+    {
+      "version": "v2",
+      "case": "venue",
+      "trial": 1,
+      "prompt": "Quote the supporting sentence exactly. If absent, say UNKNOWN.\nEvidence: The session is in Hall C.\nQuestion: Where is the session?",
+      "answer": "The session is in Hall C.",
+      "expected": "Hall C",
+      "failures": [],
+      "api_ms": null
+    }
+  ]
+}

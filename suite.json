@@ -1,0 +1,38 @@
+{
+  "prompts": {
+    "v1": "Answer briefly. {question}\n{evidence}",
+    "v2": "Quote the supporting sentence exactly. If absent, say UNKNOWN.\nEvidence: {evidence}\nQuestion: {question}"
+  },
+  "cases": [
+    {
+      "id": "deadline",
+      "question": "When is release?",
+      "evidence": "Release is on Monday.",
+      "expected": "Monday",
+      "replay": {
+        "v1": "Release is on Tuesday.",
+        "v2": "Release is on Monday."
+      }
+    },
+    {
+      "id": "missing",
+      "question": "What is the fee?",
+      "evidence": "Registration is open.",
+      "expected": null,
+      "replay": {
+        "v1": "It costs $10.",
+        "v2": "UNKNOWN"
+      }
+    },
+    {
+      "id": "venue",
+      "question": "Where is the session?",
+      "evidence": "The session is in Hall C.",
+      "expected": "Hall C",
+      "replay": {
+        "v1": "Hall C",
+        "v2": "The session is in Hall C."
+      }
+    }
+  ]
+}
