@@ -1,0 +1,247 @@
+{
+  "metrics": {
+    "Original": "21/24",
+    "Variant": "19/24",
+    "Score drops": 22
+  },
+  "columns": [
+    "Query",
+    "Expected",
+    "A",
+    "B",
+    "Rank A",
+    "Rank B"
+  ],
+  "rows": [
+    [
+      "Which NFL team represented the AFC at Super Bowl 50?",
+      "Super Bowl 50",
+      "Super Bowl 50",
+      "Super Bowl 50",
+      1,
+      1
+    ],
+    [
+      "What was Maria Curie the first female recipient of?",
+      "Warsaw",
+      "Abstain",
+      "Abstain",
+      1,
+      1
+    ],
+    [
+      "In what country is Normandy located?",
+      "Normans",
+      "Normans",
+      "Abstain",
+      1,
+      1
+    ],
+    [
+      "In what year was Nikola Tesla born? ",
+      "Nikola Tesla",
+      "Nikola Tesla",
+      "Nikola Tesla",
+      1,
+      1
+    ],
+    [
+      "What branch of theoretical computer science deals with broadly classifying computational problems by difficulty and class of relationship?",
+      "Computational complexity theory",
+      "Computational complexity theory",
+      "Computational complexity theory",
+      1,
+      1
+    ],
+    [
+      "What is a course of study called?",
+      "Teacher",
+      "Abstain",
+      "Abstain",
+      1,
+      1
+    ],
+    [
+      "Of what nationality was Martin Luther?",
+      "Martin Luther",
+      "Martin Luther",
+      "Martin Luther",
+      1,
+      1
+    ],
+    [
+      "What is Southern California often abbreviated as?",
+      "Southern California",
+      "Southern California",
+      "Southern California",
+      1,
+      1
+    ],
+    [
+      "What company was formed by the merger of Sky Television and British Satellite Broadcasting?",
+      "Sky (United Kingdom)",
+      "Sky (United Kingdom)",
+      "Sky (United Kingdom)",
+      1,
+      1
+    ],
+    [
+      "What kind of economy does Victoria have?",
+      "Victoria (Australia)",
+      "Victoria (Australia)",
+      "Abstain",
+      1,
+      1
+    ],
+    [
+      "Where was France's Huguenot population largely centered?",
+      "Huguenot",
+      "Huguenot",
+      "Huguenot",
+      1,
+      1
+    ],
+    [
+      "Along with geothermal and nuclear, what is a notable non-combustion heat source?",
+      "Steam engine",
+      "Steam engine",
+      "Steam engine",
+      1,
+      1
+    ],
+    [
+      "The atomic number of the periodic table for oxygen?",
+      "Oxygen",
+      "Oxygen",
+      "Oxygen",
+      1,
+      1
+    ],
+    [
+      "When did the 1973 oil crisis begin?",
+      "1973 oil crisis",
+      "1973 oil crisis",
+      "1973 oil crisis",
+      1,
+      1
+    ],
+    [
+      "What project put the first Americans into space?",
+      "Apollo program",
+      "Apollo program",
+      "Apollo program",
+      1,
+      1
+    ],
+    [
+      "What are the three sources of European Union law?",
+      "European Union law",
+      "European Union law",
+      "European Union law",
+      1,
+      1
+    ],
+    [
+      "Which name is also used to describe the Amazon rainforest in English?",
+      "Amazon rainforest",
+      "Amazon rainforest",
+      "Amazon rainforest",
+      1,
+      1
+    ],
+    [
+      "What are Ctenophora commonly known as?",
+      "Ctenophora",
+      "Ctenophora",
+      "Ctenophora",
+      1,
+      1
+    ],
+    [
+      "Which city is the fifth-largest city in California?",
+      "Fresno, California",
+      "Fresno, California",
+      "Fresno, California",
+      1,
+      1
+    ],
+    [
+      "What did Paul Baran develop ",
+      "Packet switching",
+      "Abstain",
+      "Abstain",
+      1,
+      1
+    ],
+    [
+      "Where did the black death originate?",
+      "Black Death",
+      "Black Death",
+      "Black Death",
+      1,
+      1
+    ],
+    [
+      "An igneous rock is a rock that crystallizes from what?",
+      "Geology",
+      "Geology",
+      "Geology",
+      1,
+      1
+    ],
+    [
+      "How many miles south of Edinburgh is Newcastle?",
+      "Newcastle upon Tyne",
+      "Newcastle upon Tyne",
+      "Newcastle upon Tyne",
+      1,
+      1
+    ],
+    [
+      "where is the Victoria and Albert Museum located?",
+      "Victoria and Albert Museum",
+      "Victoria and Albert Museum",
+      "Victoria and Albert Museum",
+      1,
+      1
+    ]
+  ],
+  "chart": [
+    0.5985022857338839,
+    0.31632345305845516,
+    0.3853792211756082,
+    0.6378941617407288,
+    0.6982622565769241,
+    0.25521185324200046,
+    0.6316168209659343,
+    0.5984261262433188,
+    0.6727878324475343,
+    0.39204017509963374,
+    0.5783877481614245,
+    0.4041124056074149,
+    0.5942987845060149,
+    0.6535095592081503,
+    0.46044053305608873,
+    0.6850747383724369,
+    0.6678501174182376,
+    0.4202829936893949,
+    0.4327889678007564,
+    0.2989018122257395,
+    0.6329081474874786,
+    0.6374870666039885,
+    0.6060334677832033,
+    0.6115131412650927
+  ],
+  "caption": "Variant similarity to the labelled paragraph",
+  "note": "Top-1 retrieval on one labelled question per article. The variant changes the query prefix. This measures retrieval, not generation.",
+  "source": "SQuAD 1.1",
+  "model": "MiniLM L6 · int8",
+  "parameter": 0.4,
+  "query": "Find the passage that answers this question.",
+  "elapsed_ms": 1956,
+  "assets": {
+    "model.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+    "squad.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}
