@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PromptTrace</title>
+    <link rel="stylesheet" href="/studio.css" />
+    <script src="/studio.js" defer></script>
+  </head>
+  <body>
+    <form class="panel" id="gate" hidden>
+      <h1>PromptTrace</h1>
+      <p id="issue"></p>
+      <label for="secret">Workspace key</label
+      ><input
+        id="secret"
+        type="password"
+        required
+        autocomplete="current-password"
+      /><button class="primary">Unlock</button>
+    </form>
+    <div id="shell" hidden>
+      <header>
+        <div class="identity">
+          <svg
+            class="logo"
+            viewBox="0 0 38 38"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 6H16V18H4Z M22 20H34V32H22Z M23 6L34 6L34 13 M4 24V32H15"
+            /></svg
+          ><span id="brand">PromptTrace</span>
+        </div>
+        <nav aria-label="PromptTrace">
+          <a href="#split-test">Split test</a
+          ><a href="#failure-explorer">Failure explorer</a
+          ><a href="#replay-answers">Replay answers</a>
+        </nav>
+        <div class="tools">
+          <select id="history" aria-label="Open saved run"></select
+          ><button id="erase" hidden>Delete run</button
+          ><button id="logout" hidden>Sign out</button>
+        </div>
+      </header>
+      <main>
+        <section id="work"></section>
+        <section id="custom" hidden>
+          <div class="spread">
+            <h1>Replay answers</h1>
+            <span id="tag" class="chip"></span>
+          </div>
+          <p id="subtitle"></p>
+          <div class="custom">
+            <form id="form" class="panel">
+              <div id="fields"></div>
+              <p class="note">
+                Use non-sensitive inputs. Saved files are stored locally on the
+                server.
+              </p>
+              <div class="actions">
+                <button class="primary" id="run" type="submit">
+                  Evaluate prompts</button
+                ><button type="button" id="reset">Reset inputs</button>
+              </div>
+            </form>
+            <article class="panel" id="res"></article>
+          </div>
+        </section>
+        <footer id="trace"></footer>
+      </main>
+    </div>
+    <div id="status" role="status"></div>
+  </body>
+</html>
